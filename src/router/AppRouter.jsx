@@ -1,13 +1,13 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Home from "@/pages/Home";
-import About from "@/pages/About";
-import Skills from "@/pages/Skills";
-import Experience from "@/pages/Experience";
-import Contact from "@/pages/Contact";
-import AkazaScene from "@/components/3d/Akaza";
+import Home from "@/Pages/Home";
+import About from "@/Pages/About";
+import Skills from "@/Pages/Skills";
+import Experience from "@/Pages/Experience";
+import Contact from "@/Pages/Contact";
 import AkazaPortfolioPage from "@/components/3d/Akaza";
 import MangaGallery from "@/components/common/MangaGallary";
+
 
 export default function AppRouter() {
   return (
